@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Election Guide Assistant | Understand Your Vote</title>
+    <meta name="description" content="An interactive assistant to help you understand the election process, timelines, and steps to vote.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <div class="logo">Vote<span>Wise</span></div>
+            <nav>
+                <button id="reset-btn">Reset Process</button>
+            </nav>
+        </header>
+
+        <main>
+            <section id="chat-container">
+                <div id="chat-history">
+                    <div class="message assistant">
+                        <div class="bubble">
+                            Hi! I'm your Election Assistant. I'm here to guide you through the voting process and timelines. How can I help you today?
+                        </div>
+                    </div>
+                </div>
+                
+                <div id="options-container">
+                    <button class="option-btn" data-step="eligibility">Am I eligible to vote?</button>
+                    <button class="option-btn" data-step="registration">How do I register?</button>
+                    <button class="option-btn" data-step="timeline">What's the election timeline?</button>
+                    <button class="option-btn" data-step="voting">How do I actually vote?</button>
+                </div>
+            </section>
+
+            <section id="visualizer">
+                <div class="progress-stepper">
+                    <div class="step active" id="step-1">
+                        <div class="step-icon">1</div>
+                        <span class="step-label">Eligibility</span>
+                    </div>
+                    <div class="step" id="step-2">
+                        <div class="step-icon">2</div>
+                        <span class="step-label">Registration</span>
+                    </div>
+                    <div class="step" id="step-3">
+                        <div class="step-icon">3</div>
+                        <span class="step-label">Education</span>
+                    </div>
+                    <div class="step" id="step-4">
+                        <div class="step-icon">4</div>
+                        <span class="step-label">Voting</span>
+                    </div>
+                </div>
+                
+                <div id="content-display">
+                    <div class="info-card">
+                        <h2 id="display-title">Welcome to VoteWise</h2>
+                        <p id="display-text">Select an option to start your journey. We'll track your progress through the four main stages of the election process.</p>
+                        <div id="display-visual" class="placeholder-visual">
+                            <!-- Visuals will be injected here -->
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 VoteWise Election Guide. Empowering every voice.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
